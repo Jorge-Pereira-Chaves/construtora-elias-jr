@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Construções ou reformas",
+    "description": "Solicite um orçamento para construir ou reformar.",
+    "items": ["Construção de imóveis", "Reforma de ambientes"]
+  },
+  {
+    "title": "Molduras em gesso",
+    "description": "Descreva o ambiente e o tipo de moldura que procura.",
+    "items": ["Instalação de molduras", "Acabamento em gesso"]
+  },
+  {
+    "title": "Porcelanatos",
+    "description": "Informe o local e a área aproximada para o assentamento.",
+    "items": ["Assentamento de porcelanato", "Acabamento do revestimento"]
+  },
+  {
+    "title": "Pinturas",
+    "description": "Informe quais superfícies deseja pintar.",
+    "items": ["Preparação da superfície", "Aplicação da pintura"]
+  }
+]

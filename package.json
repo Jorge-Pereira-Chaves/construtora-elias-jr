@@ -1,0 +1,28 @@
+{
+  "name": "construtora-elias-jr",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "dev:netlify": "npx --yes netlify-cli@23 dev"
+  },
+  "dependencies": {
+    "nodemailer": "8.0.5",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.3",
+    "@types/nodemailer": "7.0.4",
+    "@types/react": "19.2.0",
+    "@types/react-dom": "19.2.0",
+    "typescript": "5.9.3",
+    "vite": "7.2.2"
+  },
+  "overrides": {
+    "postcss": "8.5.6"
+  }
+}
